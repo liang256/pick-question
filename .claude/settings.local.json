@@ -2,7 +2,10 @@
   "permissions": {
     "allow": [
       "Bash(mv /Users/kani/projects/question-chat/.env /tmp/question-chat-env-backup)",
-      "Bash(mv /Users/kani/projects/question-chat/.mcp.json /tmp/question-chat-mcp-backup.json)"
+      "Bash(mv /Users/kani/projects/question-chat/.mcp.json /tmp/question-chat-mcp-backup.json)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(npm run *)"
     ]
   }
 }

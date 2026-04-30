@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "supabase": {
+      "type": "http",
+      "url": "https://mcp.supabase.com/mcp?project_ref=egjauculagywicoyjemo",
+      "headers": {
+        "Authorization": "Bearer sb_publishable_C5wH-Qquebr7PQwHuKC5ww_O6qCHb4o"
+      }
+    }
+  }
+}
