@@ -13,8 +13,8 @@ export function useCurrentPick() {
       .from('current_pick')
       .select('*')
       .maybeSingle()
-      .then(({ data }) => {
-        setCurrentPick(data as CurrentPick | null)
+      .then(({ data, error }) => {
+        if (!error) setCurrentPick(data as CurrentPick | null)
         setLoading(false)
       })
 

@@ -4,7 +4,8 @@ const STORAGE_KEY = 'question-chat-user'
 
 export function getIdentity(): User | null {
   if (typeof window === 'undefined') return null
-  return (localStorage.getItem(STORAGE_KEY) as User) ?? null
+  const val = localStorage.getItem(STORAGE_KEY)
+  return val === 'kani' || val === 'ellen' ? val : null
 }
 
 export function setIdentity(user: User): void {

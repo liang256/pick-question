@@ -18,7 +18,7 @@ export function useFilters() {
     const stored = localStorage.getItem(STORAGE_KEY)
     if (stored) {
       try {
-        setFiltersState(JSON.parse(stored))
+        setFiltersState({ ...DEFAULT_FILTERS, ...JSON.parse(stored) })
       } catch {
         // ignore malformed stored value
       }

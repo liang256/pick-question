@@ -24,11 +24,15 @@ export default function MainScreen({ identity }: Props) {
   const { currentPick, loading } = useCurrentPick()
 
   useEffect(() => {
-    Promise.all([fetchQuestions(), fetchSeenIds()]).then(([qs, seen]) => {
-      setQuestions(qs)
-      setCollections(getCollections(qs))
-      setSeenIds(seen)
-    })
+    Promise.all([fetchQuestions(), fetchSeenIds()])
+      .then(([qs, seen]) => {
+        setQuestions(qs)
+        setCollections(getCollections(qs))
+        setSeenIds(seen)
+      })
+      .catch(() => {
+        // questions unavailable — app stays in empty state
+      })
   }, [])
 
   const candidates = filterQuestions(questions, filters, seenIds)
@@ -39,18 +43,20 @@ export default function MainScreen({ identity }: Props) {
     setPicking(true)
     const question = pickRandom(candidates)!
     const now = new Date().toISOString()
-    await supabase.from('current_pick').upsert({
+    const { error } = await supabase.from('current_pick').upsert({
       id: 1,
       question_id: question.id,
       picked_by: identity,
       picked_at: now,
     })
-    await supabase.from('history').insert({
-      question_id: question.id,
-      picked_by: identity,
-      picked_at: now,
-    })
-    setSeenIds(prev => new Set([...prev, question.id]))
+    if (!error) {
+      await supabase.from('history').insert({
+        question_id: question.id,
+        picked_by: identity,
+        picked_at: now,
+      })
+      setSeenIds(prev => new Set([...prev, question.id]))
+    }
     setPicking(false)
   }
 
