@@ -1,0 +1,416 @@
+[
+  {
+    "id": 1,
+    "content": "說出一個你在群體或關係中最令你驕傲的特質？你怎麼發現的？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 2,
+    "content": "最近一次讓你感到內疚的事情是什麼？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 3,
+    "content": "你會如何形容在家庭中你所扮演的角色？家庭成員也這樣看待你嗎？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 4,
+    "content": "工作或學習之餘，你最常做的休閒活動是什麼？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 5,
+    "content": "你覺得自己比較像外向還是內向的人？有沒有具體例子？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 6,
+    "content": "你認為最能讓你放鬆或最療癒的事情是什麼？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 7,
+    "content": "分享一個你印象深刻的失敗經歷，描述當初的感受，以及你現在如何看待它？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 8,
+    "content": "你覺得自己在社交中最大的優勢是什麼？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 9,
+    "content": "描述一次你克服恐懼的經歷，當時發生了什麼？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 10,
+    "content": "分享一件你會全力以赴達成的一件事，當時你有什麼心情？為了什麼而去努力？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 11,
+    "content": "最近有沒有誰說過一句話，或做過一件事，讓你覺得「他真的懂我」？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 12,
+    "content": "小時候最喜歡的一部卡通或動畫是什麼？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 13,
+    "content": "分享一份近期生活中得到的體悟？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 14,
+    "content": "如果可以重塑與某人的關係，你最希望改變哪個部分？為什麼？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 15,
+    "content": "你認為你的形象是什麼？你做過什麼與你形象不符的事(所有玩家回答)",
+    "level": 0,
+    "collection": "friend"
+  },
+  {
+    "id": 16,
+    "content": "最近有沒有什麼時刻讓你紅了眼眶？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 17,
+    "content": "你最近一次對父母撒謊是什麼時候？是什麼事件？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 18,
+    "content": "描述一次你覺得自己被照亮的時刻(精確地說出你的特質與優點)？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 19,
+    "content": "有沒有哪一次你覺得自己的感受與需求被重要的人忽視？當時你的反應是什麼？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 20,
+    "content": "對一位玩家說出你心中的感謝。記得給一個擁抱。",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 21,
+    "content": "什麼樣的行為最令你憤怒？你都如何表達憤怒？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 22,
+    "content": "你想要在生活中融入什麼樣的新習慣？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 23,
+    "content": "關於童年，你最難忘的記憶是什麼？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 24,
+    "content": "想像一個完美的「療癒日」你會怎麼安排？哪些元素對你來說是最療癒的？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 25,
+    "content": "你覺得怎麼樣的經歷最能讓人重新認識自己？分享一件關於你的人生轉折點。",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 26,
+    "content": "嘉許在場某一人的行為、特質或是共同經歷的回憶。他對你產生了什麼影響？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 27,
+    "content": "你認為自己在哪些方面成長最多？他是否來自什麼關鍵事件或人物？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 28,
+    "content": "如果你能瞬間掌握一種才藝，你會選什麼？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 29,
+    "content": "你認為過去一年裡，你最大的成長是什麼？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 30,
+    "content": "抽到卡的人，指定兩位玩家扮演最醜的鬼臉！並且合影一張。",
+    "level": 0,
+    "collection": "friend"
+  },
+  {
+    "id": 31,
+    "content": "所有玩家用十秒唱一首最喜歡的歌。",
+    "level": 0,
+    "collection": "friend"
+  },
+  {
+    "id": 32,
+    "content": "請大家分享最想對你說的一歌話，可能是感謝、稱讚或祝福。(由所有玩家回應抽卡人)",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 33,
+    "content": "你覺得自己身上最值得驕傲的特質是什麼？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 34,
+    "content": "如果不會被嘲笑或反對，你最想完成什麼事情？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 35,
+    "content": "分享一個現在生活中最喜歡的部分？他滿足了你內心什麼樣的需求？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 36,
+    "content": "所有玩家分享你小時候的樣子！",
+    "level": 0,
+    "collection": "friend"
+  },
+  {
+    "id": 37,
+    "content": "你覺得維持一段友誼最重要的元素是什麼？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 38,
+    "content": "分享人生的第一份工作與心境，有什麼特別的回憶嗎？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 39,
+    "content": "如果可以回到過去刪除某一個記憶，那會是什麼樣的事件？重來一次的話，你會怎麼做？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 40,
+    "content": "什麼事是你知道要改變，但總告訴自己還有時間？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 41,
+    "content": "如果現在有機會對一個人說出你的歉意或感謝，你會選誰？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 42,
+    "content": "大家會如何向陌生人介紹我呢？(由所有玩家回應抽卡人)",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 43,
+    "content": "如果能夠回到某個特定年齡，你會想回到幾歲？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 44,
+    "content": "送大家你很喜歡的一段話，它如何影響你？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 45,
+    "content": "所有玩家想出三個代表自己的標籤，並分享原因。",
+    "level": 0,
+    "collection": "friend"
+  },
+  {
+    "id": 46,
+    "content": "所有玩家分享平常你都如何表達「愛」？",
+    "level": 0,
+    "collection": "friend"
+  },
+  {
+    "id": 47,
+    "content": "所有玩家分享一句深刻影響你的話！",
+    "level": 0,
+    "collection": "friend"
+  },
+  {
+    "id": 48,
+    "content": "所有玩家分享一張最近拍的照片，並說說他的故事。",
+    "level": 0,
+    "collection": "friend"
+  },
+  {
+    "id": 49,
+    "content": "所有玩家分享兩件今天想感恩的事。",
+    "level": 0,
+    "collection": "friend"
+  },
+  {
+    "id": 50,
+    "content": "談談你正面對的人生課題，阻礙你的是什麼？你認為自己會怎麼突破？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 51,
+    "content": "在家庭關係中你最想改變的是什麼？最需要克服的是什麼？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 52,
+    "content": "面對壓力與挑戰時，你如何給予自己力量與信心？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 53,
+    "content": "分享一個你一直想做但至今都未完成的事情？如果選擇去完成它，該克服什麼挑戰？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 54,
+    "content": "如果可以跟任何一個人吃飯，你會選誰？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 55,
+    "content": "有沒有哪件事當時讓你感到心碎，但現在想起來已經可以微笑面對？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 56,
+    "content": "你認為一段理想的關係，需要具備哪些特質？為什麼？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 57,
+    "content": "你曾經完成過最有成就感的一件事是什麼？你是如何完成的？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 58,
+    "content": "有沒有哪一本書或哪一部電影，讓你看完印象深刻？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 59,
+    "content": "所有玩家合照並打卡上傳！",
+    "level": 0,
+    "collection": "friend"
+  },
+  {
+    "id": 60,
+    "content": "分享一個最近讓你覺得好笑或開心的時刻。",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 61,
+    "content": "分享一個最近讓你感到幸運的事情。",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 62,
+    "content": "邀請大家說說對你的第一印象？(由所有玩家回應抽卡人)",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 63,
+    "content": "你曾經做過最勇敢的決定是什麼？分享一下當時的心境為何？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 64,
+    "content": "分享你與父母之間印象最深刻的一個回憶？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 65,
+    "content": "在生命最後的時刻，你會最感謝自己做過哪個決定？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 66,
+    "content": "你會如何表達關心或在乎？身邊的人都能收到嗎？",
+    "level": 2,
+    "collection": "friend"
+  },
+  {
+    "id": 67,
+    "content": "分享生命中最讓你感到幸福的時刻？是什麼讓它如此特別？",
+    "level": 3,
+    "collection": "friend"
+  },
+  {
+    "id": 68,
+    "content": "你最喜歡收到什麼樣子的禮物？",
+    "level": 1,
+    "collection": "friend"
+  },
+  {
+    "id": 69,
+    "content": "分享人際關係中你最想被珍惜的是什麼？你也珍惜跟你有相同特典的人嗎？",
+    "level": 3,
+    "collection": "friend"
+  }
+]
