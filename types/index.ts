@@ -3,7 +3,7 @@ export type User = 'kani' | 'ellen'
 export interface Question {
   id: number
   content: string
-  level: 1 | 2 | 3 | 4
+  level: 0 | 1 | 2 | 3 | 4
   collection: string
 }
 

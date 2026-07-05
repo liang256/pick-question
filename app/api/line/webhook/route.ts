@@ -1,6 +1,7 @@
 import crypto from 'node:crypto'
-import { lineHelpText, formatQuestionReply, parseDrawCardCommand } from '@/lib/lineCommand'
+import { lineHelpText, formatQuestionReply, parseDrawCardCommand, parseAddQuestionCommand } from '@/lib/lineCommand'
 import { pickLocalQuestion } from '@/lib/localQuestions'
+import { addLineQuestion, pickLineQuestion } from '@/lib/supabaseQuestions'
 
 export const runtime = 'nodejs'
 
@@ -67,12 +68,36 @@ async function replyText(replyToken: string, text: string): Promise<void> {
 }
 
 async function buildReplyText(text: string): Promise<string> {
+  const addContent = parseAddQuestionCommand(text)
+  if (addContent !== null) {
+    if (!addContent) return '❌ 請在「新增問題」後輸入問題內容'
+    try {
+      const question = await addLineQuestion(addContent)
+      return `✅ 已新增問題 #${question.id}：${question.content}`
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : String(err)
+      console.error('[pick-question] addLineQuestion error:', msg)
+      return '❌ 無法新增問題，請稍後再試'
+    }
+  }
+
   const command = parseDrawCardCommand(text)
   if (!command) return lineHelpText
 
+  if (command.source === 'line') {
+    try {
+      const question = await pickLineQuestion()
+      if (!question) return '目前沒有可抽的題目'
+      return formatQuestionReply(command.label, question)
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : String(err)
+      console.error('[pick-question] pickLineQuestion error:', msg)
+      return '❌ 無法抽題，請稍後再試'
+    }
+  }
+
   const question = await pickLocalQuestion(command.collection)
   if (!question) return '目前沒有可抽的題目'
-
   return formatQuestionReply(command.label, question)
 }
 
